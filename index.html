@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Resale Intelligence Academy – Zugang</title>
+  <meta name="description" content="Business‑Academy Infokurs für Einsteiger: Resale & Second‑Hand verstehen, Betrug erkennen, sicher handeln." />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="app app--auth">
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand__mark" aria-hidden="true">RI</div>
+      <div class="brand__text">
+        <div class="brand__name">Resale Intelligence Academy</div>
+        <div class="brand__tag">Sicher & smart im Second‑Hand‑Markt: verstehen, erkennen, schützen.</div>
+      </div>
+    </div>
+    <div class="topbar__right">
+      <a class="link link--muted" href="about.html">Über den Kurs</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card auth-card">
+      <h1 class="h1">Zugang aktivieren</h1>
+      <p class="muted">
+        Gib deinen Zugangscode ein, um den Kurs zu starten. Der Code wird in diesem Browser als „verbraucht“ markiert
+        (LocalStorage). Das ist bewusst <strong>kein Hochsicherheits‑System</strong>, aber realistisch für GitHub Pages.
+      </p>
+
+      <form id="authForm" class="form" autocomplete="off" novalidate>
+        <label class="label" for="accessCode">Zugangscode</label>
+        <div class="input-row">
+          <input id="accessCode" class="input" inputmode="text" placeholder="z. B. RIA-2026-AB12" required />
+          <button class="btn btn--primary" type="submit">Freischalten</button>
+        </div>
+        <div id="authMsg" class="msg" role="status" aria-live="polite"></div>
+
+        <div class="split">
+          <div class="chip">
+            <span class="chip__dot"></span>
+            <span class="chip__text">Tipp: Für Demo‑Zwecke sind Beispielcodes hinterlegt.</span>
+          </div>
+          <button id="resetBtn" class="btn btn--ghost" type="button" title="LocalStorage löschen (Demo)">
+            Demo zurücksetzen
+          </button>
+        </div>
+      </form>
+
+      <hr class="hr" />
+
+      <div class="grid grid--2">
+        <div class="info">
+          <h2 class="h2">Inhalt in 60 Sekunden</h2>
+          <ul class="list">
+            <li>Resale-Markt verstehen</li>
+            <li>Betrug & Fakes erkennen (Analyse)</li>
+            <li>Buyer-Safety Prozess & Checklisten</li>
+            <li>Quiz + Zertifikat am Ende</li>
+          </ul>
+        </div>
+        <div class="info">
+          <h2 class="h2">Stil</h2>
+          <p class="muted">Sachlich. Modern. Nicht textlastig. Fokus: Prävention, nicht „Tricks“.</p>
+          <a class="btn btn--secondary" href="about.html">Details</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__left">© 2026 Resale Intelligence Academy</div>
+      <div class="footer__right">
+        <a class="link link--muted" href="legal.html">Hinweise</a>
+        <span class="dot">•</span>
+        <a class="link link--muted" href="help.html">Hilfe</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    // Page bootstrap
+    App.initAuthPage();
+  </script>
+</body>
+</html>

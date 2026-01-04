@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hilfe – Resale Intelligence Academy</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="app">
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Zur Startseite">
+      <div class="brand__mark" aria-hidden="true">RI</div>
+      <div class="brand__text">
+        <div class="brand__name">Resale Intelligence Academy</div>
+        <div class="brand__tag">Sicher & smart im Second‑Hand‑Markt: verstehen, erkennen, schützen.</div>
+      </div>
+    </a>
+    <div class="topbar__right">
+      <a class="btn btn--secondary" href="index.html">Zugang</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 class="h1">Hilfe & FAQ</h1>
+
+      <div class="faq">
+        <details class="faq__item" open>
+          <summary>Ich habe den Code eingegeben, aber komme nicht weiter.</summary>
+          <div class="faq__body">
+            Prüfe Groß-/Kleinschreibung und Leerzeichen. Wenn du in der Demo bist: Nutze einen der Beispielcodes
+            (steht im Quellcode unter <code>DATA.accessCodes</code>). Danach wirst du automatisch zu <code>course.html</code> weitergeleitet.
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>Warum ist das „nicht hochsicher“?</summary>
+          <div class="faq__body">
+            GitHub Pages liefert statische Dateien aus – ohne Server. Daher basiert die Zugangskontrolle hier nur auf
+            Browser‑Speicher (LocalStorage). Für echte Monetarisierung brauchst du normalerweise ein Backend / Payment‑Provider.
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>Wie setze ich alles zurück?</summary>
+          <div class="faq__body">
+            Auf der Startseite gibt es <em>„Demo zurücksetzen“</em>. Alternativ: Browser‑Einstellungen → Website‑Daten löschen.
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary>Kann ich Inhalte erweitern?</summary>
+          <div class="faq__body">
+            Ja. Die Module sind datengetrieben in <code>assets/js/data.js</code>. Du kannst Texte, Checklisten,
+            Quizfragen und Szenarien dort ergänzen, ohne das Layout anzufassen.
+          </div>
+        </details>
+      </div>
+
+      <div class="split">
+        <a class="btn btn--primary" href="index.html">Zur Startseite</a>
+        <a class="btn btn--ghost" href="legal.html">Hinweise</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__left">© 2026 Resale Intelligence Academy</div>
+      <div class="footer__right">
+        <a class="link link--muted" href="about.html">Über den Kurs</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Modul 3 – Resale Intelligence Academy</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="app" data-page="module" data-module="3">
+  <header class="topbar">
+    <a class="brand" href="course.html" aria-label="Zur Kursübersicht">
+      <div class="brand__mark" aria-hidden="true">RI</div>
+      <div class="brand__text">
+        <div class="brand__name">Resale Intelligence Academy</div>
+        <div class="brand__tag" id="moduleTag">Modul</div>
+      </div>
+    </a>
+
+    <div class="topbar__right">
+      <div class="progress-mini" title="Gesamtfortschritt">
+        <div class="progress-mini__bar" id="miniProgress"></div>
+      </div>
+      <a class="btn btn--secondary" href="course.html">Übersicht</a>
+      <button class="btn btn--ghost" id="logoutBtn" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="module-hero">
+      <div class="module-hero__left">
+        <h1 class="h1" id="moduleTitle">Modul 3</h1>
+        <p class="muted" id="moduleIntro"></p>
+
+        <div class="module-hero__meta">
+          <div class="pill" id="moduleStatus">Status: —</div>
+          <div class="pill">Notizen & Checklisten speichern lokal</div>
+        </div>
+      </div>
+      <div class="module-hero__right">
+        <img class="hero-img" id="moduleImg" alt="" />
+      </div>
+    </section>
+
+    <section class="grid grid--2">
+      <div class="card card--flat">
+        <div class="card__head">
+          <h2 class="h2">Kernideen</h2>
+          <div class="muted small">Kurz, klar, sofort anwendbar.</div>
+        </div>
+        <div id="contentBlocks" class="blocks"></div>
+      </div>
+
+      <div class="card card--flat">
+        <div class="card__head">
+          <h2 class="h2">Checkliste</h2>
+          <div class="muted small">Hake ab, was du verstanden hast.</div>
+        </div>
+        <div id="checklist" class="checklist"></div>
+      </div>
+    </section>
+
+    <section class="grid grid--2">
+      <div class="card card--flat">
+        <div class="card__head">
+          <h2 class="h2">Szenario</h2>
+          <div class="muted small">Trainiere Entscheidungen ohne Risiko.</div>
+        </div>
+        <div id="scenario" class="scenario"></div>
+      </div>
+
+      <div class="card">
+        <div class="card__head">
+          <h2 class="h2">Mini‑Quiz</h2>
+          <div class="muted small">Zum Abschluss: kurzer Wissens‑Check.</div>
+        </div>
+        <form id="quiz" class="quiz" novalidate></form>
+        <div class="split">
+          <button class="btn btn--primary" id="quizSubmit" type="button">Quiz auswerten</button>
+          <a class="btn btn--secondary" id="nextBtn" href="course.html">Weiter</a>
+        </div>
+        <div id="quizMsg" class="msg" role="status" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card__head">
+        <h2 class="h2">Notizen (privat)</h2>
+        <div class="muted small">Deine private Zusammenfassung (LocalStorage).</div>
+      </div>
+      <textarea class="textarea" id="notes" rows="6" placeholder="Schreibe deine wichtigsten Learnings…"></textarea>
+      <div class="split">
+        <button class="btn btn--secondary" id="saveNotes" type="button">Notizen speichern</button>
+        <button class="btn btn--ghost" id="clearNotes" type="button">Notizen löschen</button>
+      </div>
+      <div id="notesMsg" class="msg" role="status" aria-live="polite"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__left">© 2026 Resale Intelligence Academy</div>
+      <div class="footer__right">
+        <a class="link link--muted" href="legal.html">Hinweise</a>
+        <span class="dot">•</span>
+        <a class="link link--muted" href="help.html">Hilfe</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    App.requireAuth();
+    App.initModulePage();
+  </script>
+</body>
+</html>

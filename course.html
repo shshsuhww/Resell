@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kursübersicht – Resale Intelligence Academy</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="app" data-page="dashboard">
+  <header class="topbar">
+    <a class="brand" href="course.html" aria-label="Zur Kursübersicht">
+      <div class="brand__mark" aria-hidden="true">RI</div>
+      <div class="brand__text">
+        <div class="brand__name">Resale Intelligence Academy</div>
+        <div class="brand__tag">Kursübersicht</div>
+      </div>
+    </a>
+
+    <div class="topbar__right">
+      <div class="progress-mini" title="Gesamtfortschritt">
+        <div class="progress-mini__bar" id="miniProgress"></div>
+      </div>
+      <button class="btn btn--ghost" id="logoutBtn" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero__left">
+        <h1 class="h1">Willkommen im Kurs</h1>
+        <p class="muted">
+          Einmalig strukturiert, jederzeit wiederholbar: arbeite dich Modul für Modul durch, hake Checklisten ab,
+          löse Mini‑Quizze und sichere dir am Ende dein Zertifikat.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" id="continueBtn" href="module1.html">Weiterlernen</a>
+          <a class="btn btn--secondary" href="certificate.html">Zertifikat</a>
+        </div>
+      </div>
+      <div class="hero__right">
+        <div class="hero-card">
+          <div class="hero-card__top">
+            <div class="kpi">
+              <div class="kpi__label">Gesamtfortschritt</div>
+              <div class="kpi__value"><span id="progressPct">0</span>%</div>
+            </div>
+            <div class="kpi">
+              <div class="kpi__label">Module erledigt</div>
+              <div class="kpi__value"><span id="modulesDone">0</span>/<span id="modulesTotal">0</span></div>
+            </div>
+          </div>
+          <div class="progress">
+            <div class="progress__bar" id="progressBar"></div>
+          </div>
+          <div class="muted small">Fortschritt speichert lokal im Browser.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card__head">
+        <h2 class="h2">Module</h2>
+        <div class="muted small">Klicke ein Modul an, um es zu starten oder fortzusetzen.</div>
+      </div>
+      <div class="modules" id="moduleList"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__left">© 2026 Resale Intelligence Academy</div>
+      <div class="footer__right">
+        <a class="link link--muted" href="help.html">Hilfe</a>
+        <span class="dot">•</span>
+        <a class="link link--muted" href="legal.html">Hinweise</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    App.requireAuth();
+    App.initDashboard();
+  </script>
+</body>
+</html>

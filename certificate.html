@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Zertifikat – Resale Intelligence Academy</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="app" data-page="certificate">
+  <header class="topbar">
+    <a class="brand" href="course.html" aria-label="Zur Kursübersicht">
+      <div class="brand__mark" aria-hidden="true">RI</div>
+      <div class="brand__text">
+        <div class="brand__name">Resale Intelligence Academy</div>
+        <div class="brand__tag">Zertifikat</div>
+      </div>
+    </a>
+    <div class="topbar__right">
+      <a class="btn btn--secondary" href="course.html">Zur Übersicht</a>
+      <button class="btn btn--ghost" id="logoutBtn" type="button">Logout</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1 class="h1">Abschlusszertifikat</h1>
+      <p class="muted">
+        Freischaltung nach Abschluss aller Module. Danach: Drucken oder als PDF speichern.
+      </p>
+
+      <div class="grid grid--2">
+        <div>
+          <label class="label" for="studentName">Dein Name (für das Zertifikat)</label>
+          <input id="studentName" class="input" placeholder="Vorname Nachname" />
+          <div class="split">
+            <button class="btn btn--primary" id="renderCertBtn" type="button">Zertifikat erstellen</button>
+            <button class="btn btn--secondary" id="printCertBtn" type="button" disabled>Als PDF / Drucken</button>
+          </div>
+          <div id="certMsg" class="msg" role="status" aria-live="polite"></div>
+        </div>
+
+        <div class="hero-card">
+          <div class="kpi">
+            <div class="kpi__label">Status</div>
+            <div class="kpi__value" id="certStatus">Prüfe…</div>
+          </div>
+          <div class="muted small">
+            Hinweis: Der Kurs speichert deinen Fortschritt lokal im Browser. Wechselst du das Gerät, ist der Status dort neu.
+          </div>
+        </div>
+      </div>
+
+      <hr class="hr" />
+
+      <div id="certificate" class="certificate" aria-hidden="true">
+        <div class="certificate__inner">
+          <div class="certificate__badge">Zertifikat</div>
+          <div class="certificate__title">Resale Intelligence Academy</div>
+          <div class="certificate__sub">Infokurs: Resale & Second‑Hand‑Marktplätze</div>
+
+          <div class="certificate__name" id="certName">—</div>
+          <div class="certificate__text">
+            hat den Kurs erfolgreich abgeschlossen und die Kompetenzziele
+            <strong>Marktverständnis</strong>, <strong>Risikoerkennung</strong> und <strong>Schutzstrategien</strong> nachgewiesen.
+          </div>
+
+          <div class="certificate__meta">
+            <div>
+              <div class="certificate__metaLabel">Datum</div>
+              <div class="certificate__metaValue" id="certDate">—</div>
+            </div>
+            <div>
+              <div class="certificate__metaLabel">Validierung</div>
+              <div class="certificate__metaValue">Local Completion ID: <span id="certId">—</span></div>
+            </div>
+          </div>
+
+          <div class="certificate__sig">
+            <div class="sig">
+              <div class="sig__line"></div>
+              <div class="sig__label">Academy Lead (Demo)</div>
+            </div>
+            <div class="sig">
+              <div class="sig__line"></div>
+              <div class="sig__label">Teilnehmer:in</div>
+            </div>
+          </div>
+
+          <div class="certificate__foot">Aufklärungskurs – keine Rechtsberatung.</div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer__left">© 2026 Resale Intelligence Academy</div>
+      <div class="footer__right">
+        <a class="link link--muted" href="legal.html">Hinweise</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script>
+    App.requireAuth();
+    App.initCertificatePage();
+  </script>
+</body>
+</html>
